@@ -1,4 +1,4 @@
-# XDU-Course-Sniper
+# XDU-Course-Pass
 
 本脚本改进自此项目：https://github.com/Sdl-Jenny/ykt
 
